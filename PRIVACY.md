@@ -1,6 +1,6 @@
 # WriteLens 개인정보처리방침 (Privacy Policy)
 
-*최종 수정일: 2026년 11월 15일*
+*최종 수정일: 2026년 12월 3일*
 
 [English](#en)
 
@@ -32,7 +32,7 @@
 
 ## 4. 권한
 
-- **인터넷 (INTERNET)**: 웹 페이지(URL) 본문과 이미지를 가져올 때, Google Play에서 새 버전을 확인할 때, 광고를 불러올 때 사용합니다. 분석할 글을 보내는 데는 쓰지 않습니다.
+- **인터넷 (INTERNET)**: 웹 페이지(URL) 본문과 이미지를 가져올 때, Google Play에서 새 버전을 확인할 때, 광고를 불러올 때, 사용 통계를 보낼 때 사용합니다. 분석할 글을 보내는 데는 쓰지 않습니다.
 - **광고 ID (com.google.android.gms.permission.AD_ID)**: Google AdMob이 광고를 표시하고 성과를 측정하는 데 광고 식별자를 쓸 수 있도록 선언합니다. 광고 식별자는 기기 설정에서 재설정하거나 삭제할 수 있습니다.
 
 그 밖의 위치, 연락처, 사진, 마이크, 계정 정보 등은 요청하지 않습니다.
@@ -52,25 +52,36 @@
 
 - 분석한 글과 분석 결과는 광고 요청에 넣지 않으며 Google이나 광고 파트너에게 보내지 않습니다.
 - 법령상 동의가 필요한 지역(예: 유럽 경제 지역)에서는 광고를 불러오기 전에 Google의 동의 화면을 먼저 보여 줍니다.
-- 앱에는 사용 통계 등 별도의 분석 도구가 없습니다.
+- 사용 통계는 아래 8장에서 따로 안내합니다.
 - 배포용 앱은 실제 광고 단위를 사용하며, 개발·테스트용 앱은 Google의 공개 테스트 광고 단위를 사용합니다.
 
-## 8. 정보 삭제
+## 8. 사용 통계 (Firebase Analytics)
+
+배포용 앱은 어떤 기능이 얼마나 쓰이는지 알고 앱을 개선하기 위해 Google의 **Firebase 애널리틱스(Google Analytics for Firebase)**를 사용합니다. 다음 정보가 Google 서버로 전송됩니다.
+
+- 앱 사용 기록: 화면 열람, 앱 실행·이용 시간 같은 자동 수집 이벤트와, 분석을 마쳤을 때의 감지된 문서 유형·글자 수 구간(예: 500~1,499자)·유형을 직접 골랐는지 여부
+- 기기 정보: 기기 모델, 운영체제 버전, 앱 버전, 언어 설정
+- 대략적인 지역: IP 주소로 추정한 국가·도시 수준의 위치(IP 주소 자체는 저장되지 않습니다)
+- 식별자: 앱 설치마다 만들어지는 앱 인스턴스 ID
+
+분석한 글, 제목, 문장, 분석 결과 문구와 이름·연락처 같은 개인 정보는 보내지 않습니다. WriteLens는 Analytics의 광고 ID 수집과 광고 목적 사용을 끕니다. 개발용 앱과 Google Play 출시 전 테스트 기기는 통계를 보내지 않습니다. 전송된 정보는 Google이 [Firebase 개인정보 보호 안내](https://firebase.google.com/support/privacy)와 [Google 개인정보처리방침](https://policies.google.com/privacy)에 따라 처리하며, 이벤트 데이터는 Google Analytics 설정에 따라 최대 14개월 동안 보관됩니다.
+
+## 9. 정보 삭제
 
 - 분석 기록은 앱의 "기록" 화면에서 하나씩 또는 모두 지울 수 있습니다.
 - "원문도 함께 저장"을 끌 때 이미 저장된 원문을 지울 수 있습니다.
 - 광고 식별자는 기기 설정(Google 또는 개인정보 보호 > 광고)에서 재설정하거나 삭제할 수 있습니다.
 - 기기 설정에서 앱 데이터를 지우거나 앱을 삭제하면 기기에 저장된 모든 정보가 삭제됩니다.
 
-## 9. 아동
+## 10. 아동
 
 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.
 
-## 10. 방침 변경
+## 11. 방침 변경
 
 이 방침이 바뀌면 이 페이지에 게시하고 최종 수정일을 고칩니다.
 
-## 11. 문의
+## 12. 문의
 
 - 개발자: next2great
 - 이메일: next2great.dev@gmail.com
@@ -81,7 +92,7 @@
 
 **WriteLens** (package `com.next2great.writelens`, "the app") analyzes Korean writing on your device — readability, long sentences, repetition, specificity and style.
 
-*Last updated: November 15, 2026*
+*Last updated: December 3, 2026*
 
 ## 1. Principles
 
@@ -107,7 +118,7 @@ This data is not sent to the developer. The app is excluded from Android cloud b
 
 ## 4. Permissions
 
-- **Internet (INTERNET)**: used to download a web page you enter and its images, to check Google Play for a new version, and to load ads. It is never used to send the text you analyze.
+- **Internet (INTERNET)**: used to download a web page you enter and its images, to check Google Play for a new version, to load ads, and to send usage statistics. It is never used to send the text you analyze.
 - **Advertising ID (com.google.android.gms.permission.AD_ID)**: declared so that Google AdMob can use the advertising ID to show ads and measure their performance. You can reset or delete the advertising ID in your device settings.
 
 The app does not request location, contacts, photos, microphone or account information.
@@ -127,21 +138,32 @@ The app shows ads through Google AdMob. To load and show ads, Google and its adv
 
 - The text you analyze and its results are never included in ad requests or sent to Google or advertising partners.
 - Where consent is required by law (for example, the European Economic Area), Google's consent form is shown before ads are loaded.
-- The app has no separate analytics such as usage statistics.
+- Usage statistics are described separately in section 8.
 - Release builds use real ad units; development and test builds use Google's public test ad units.
 
-## 8. Deleting data
+## 8. Usage statistics (Firebase Analytics)
+
+Release builds use **Google Analytics for Firebase** to learn which features are used and improve the app. The following is sent to Google:
+
+- App usage: automatically collected events such as screen views, app opens and time in app, and, when an analysis finishes, the detected document type, a character-count range (for example 500–1,499) and whether you chose the type yourself
+- Device details: device model, OS version, app version and language setting
+- Approximate region: country or city estimated from the IP address (the IP address itself is not stored)
+- Identifier: an app instance ID created for each installation
+
+The text you analyze, its title, sentences, result wording, and personal details such as names or contact information are never sent. WriteLens turns off advertising ID collection and advertising use in Analytics. Development builds and Google Play pre-launch test devices send no statistics. Google processes this information under its [Firebase privacy information](https://firebase.google.com/support/privacy) and [privacy policy](https://policies.google.com/privacy), and event data is kept for up to 14 months under the Google Analytics settings.
+
+## 9. Deleting data
 
 Delete history entries one by one or all at once in "History". When you turn off "Also save the original text", you can delete stored source text. You can reset or delete the advertising ID in your device settings. Clearing the app's data or uninstalling it removes everything stored on the device.
 
-## 9. Children
+## 10. Children
 
 The app is not directed at children under 14 and does not collect their personal information.
 
-## 10. Changes
+## 11. Changes
 
 Changes are posted on this page with a new "last updated" date.
 
-## 11. Contact
+## 12. Contact
 
 next2great — next2great.dev@gmail.com
